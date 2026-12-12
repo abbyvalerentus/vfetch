@@ -1,0 +1,41 @@
+# SPDX-License-Identifier: Unlicense
+
+---
+Checks: >
+  -*,
+  clang-analyzer-*,
+  clang-analyzer-security.*,
+  bugprone-*,
+  performance-*,
+  portability-*,
+  readability-*,
+  cert-*,
+  misc-*,
+  google-*,
+  cppcoreguidelines-*,
+  modernize-*,
+  -misc-include-cleaner,
+  -clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling
+
+CheckOptions:
+  - key:             bugprone-unsafe-functions.CustomFunctions
+    value:           "^(socket|socketpair|connect|bind|listen|accept|accept4|send|sendto|sendmsg|recv|recvfrom|recvmsg|getaddrinfo|getnameinfo|gethostbyname|gethostbyaddr|g_socket_new|g_socket_new_from_fd|g_socket_client_new|g_socket_service_new|avio_open|avio_open2)$,,is outside vfetch's direct I/O scope"
+  - key:             readability-identifier-naming.VariableCase
+    value:           lower_case
+  - key:             readability-identifier-naming.FunctionCase
+    value:           lower_case
+  - key:             readability-identifier-naming.GlobalConstantCase
+    value:           UPPER_CASE
+  - key:             readability-identifier-naming.StructCase
+    value:           CamelCase
+  - key:             readability-identifier-naming.UnionCase
+    value:           CamelCase
+  - key:             readability-identifier-naming.EnumCase
+    value:           CamelCase
+  - key:             readability-identifier-naming.EnumConstantCase
+    value:           UPPER_CASE
+  - key:             readability-identifier-naming.MacroDefinitionCase
+    value:           UPPER_CASE
+WarningsAsErrors: '*'
+HeaderFilterRegex: '.*'
+...

@@ -1,0 +1,13 @@
+[
+  {"include": ["\"bits/termios-struct.h\"", "private", "<termios.h>", "public"]},
+  {"symbol": ["termios", "full", "<termios.h>", "public"]},
+  {"include": ["\"asm-generic/errno-base.h\"", "private", "<errno.h>", "public"]},
+  {"include": ["\"asm-generic/errno.h\"", "private", "<errno.h>", "public"]},
+  {"include": ["\"asm-generic/ioctls.h\"", "private", "<sys/ioctl.h>", "public"]},
+  {"include": ["\"bits/signum-arch.h\"", "private", "<signal.h>", "public"]},
+  {"include": ["\"bits/struct_stat.h\"", "private", "<sys/stat.h>", "public"]},
+  {"include": ["\"bits/mman-linux.h\"", "private", "<sys/mman.h>", "public"]},
+  {"include": ["\"bits/termios-c_lflag.h\"", "private", "<termios.h>", "public"]},
+  {"include": ["\"bits/termios-tcflow.h\"", "private", "<termios.h>", "public"]},
+  {"include": ["\"term-seq-def.inc\"", "private", "\"term-info.h\"", "public"]}
+]

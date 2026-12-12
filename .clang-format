@@ -1,0 +1,45 @@
+# SPDX-License-Identifier: Unlicense
+
+---
+BasedOnStyle: LLVM
+
+InsertNewlineAtEOF: true
+
+IndentWidth: 2
+TabWidth: 2
+UseTab: Never
+IndentCaseLabels: true
+
+SpaceBeforeParens: ControlStatements
+SpacesInParentheses: false
+SpacesInCStyleCastParentheses: false
+SpaceAfterCStyleCast: false
+BreakBeforeBraces: Attach
+
+ColumnLimit: 80
+AllowShortFunctionsOnASingleLine: None
+AllowShortBlocksOnASingleLine: false
+AllowShortIfStatementsOnASingleLine: false
+AllowShortLoopsOnASingleLine: false
+BinPackParameters: false
+BinPackArguments: false
+
+PointerAlignment: Right
+
+AlignEscapedNewlines: Right
+IndentPPDirectives: AfterHash
+
+SortIncludes: true
+IncludeBlocks: Merge
+IncludeCategories:
+  - Regex:           '^<glib*'
+    Priority:        2
+  - Regex:           '^<sys/.*'
+    Priority:        3
+  - Regex:           '^<.*\.h>'
+    Priority:        4
+  - Regex:           '^".*"'
+    Priority:        5
+  - Regex:           '.*'
+    Priority:        6
+...

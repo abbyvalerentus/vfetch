@@ -1,0 +1,55 @@
+/* SPDX-License-Identifier: Unlicense */
+
+#ifndef SRC_SYSTEM_PROBE_H
+#define SRC_SYSTEM_PROBE_H
+
+#include "support.h"
+
+typedef enum {
+  SYSTEM_TITLE,
+  SYSTEM_OS,
+  SYSTEM_HOST,
+  SYSTEM_KERNEL,
+  SYSTEM_UPTIME,
+  SYSTEM_CPU,
+  SYSTEM_CPU_USAGE,
+  SYSTEM_GPU,
+  SYSTEM_MEMORY,
+  SYSTEM_SWAP,
+  SYSTEM_DISK,
+  SYSTEM_PACKAGES,
+  SYSTEM_SHELL,
+  SYSTEM_LOCALE,
+  SYSTEM_DISPLAY,
+  SYSTEM_DE,
+  SYSTEM_WM,
+  SYSTEM_WM_THEME,
+  SYSTEM_THEME,
+  SYSTEM_ICONS,
+  SYSTEM_FONT,
+  SYSTEM_CURSOR,
+  SYSTEM_LOCAL_IP,
+  SYSTEM_BATTERY,
+  SYSTEM_POWER_ADAPTER,
+  SYSTEM_BRIGHTNESS,
+  SYSTEM_TERMINAL,
+  SYSTEM_TERMINAL_FONT,
+  SYSTEM_BIOS,
+  SYSTEM_BOARD,
+  SYSTEM_CHASSIS,
+  SYSTEM_TPM,
+  SYSTEM_INITSYSTEM,
+  SYSTEM_LOADAVG,
+  SYSTEM_PROCESSES,
+  SYSTEM_DATETIME,
+  SYSTEM_TERMINALSIZE,
+  SYSTEM_EDITOR,
+  SYSTEM_DNS,
+  SYSTEM_CUSTOM,
+} SystemField;
+
+void append_system_id(StringBuffer *value);
+void append_system_title(StringBuffer *value);
+DynamicArray *read_system_values(SystemField field, const char *path);
+
+#endif /* SRC_SYSTEM_PROBE_H */

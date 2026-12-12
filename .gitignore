@@ -1,0 +1,6 @@
+vfetch
+*.o
+*.d
+.build-mode
+.build-mode.tmp
+.build/
